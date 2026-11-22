@@ -75,7 +75,7 @@
             <div class="modal-dialog">
                 <div class="modal-content">
                     <div class="modal-header">
-                        <h4 class="modal-title" id="exampleModalLabel"></h5>
+                        <h4 class="modal-title" id="exampleModalLabel"></h4>
                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
                     <div class="modal-body">
@@ -116,7 +116,7 @@
                         <div id="explain">
                             <p>You and another family are racing to get to Hilbert's Hotel! Solve these linear equations to get there first before it runs out of rooms.</p>
                             <h5>How to play:</h5>
-                            <p>Go to Settings to set the math rules<br>(ex: only = a + x = b and a - x = b,  a & b range from 1 - 15, and the answer can only be positive)<br>&emsp;&emsp;- Note if you allow for negative answers, the piece will move based on the magnitude of the answer<br><br>Then click the Game tab to set what game rules you want to allow<br>&emsp;&emsp;- Penalty for Wrong Answer moves you back one space if you get the answer wrong<br>&emsp;&emsp;- Steal for Wrong Answer allows the other person to steal your question if you get it wrong<br><br>Now you can the start the Race to Hilbert's Hotel! The first player presses roll to get a randomly generated linear equation.<br><br>Next you input what you think the answer is and press Check answer!<br><br>Based on the game rules you have set and whether or not you got the answer right, the piece will move or the opponent will get a turn.</p>
+                            <p>Go to Settings to set the math rules<br>(ex: only a + x = b and a - x = b,  a & b range from 1 - 15, and the answer can only be positive)<br>&emsp;&emsp;- Note if you allow for negative answers, the piece will move based on the magnitude of the answer<br><br>Then click the Game tab to set what game rules you want to allow<br>&emsp;&emsp;- Penalty for Wrong Answer moves you back one space if you get the answer wrong<br>&emsp;&emsp;- Steal for Wrong Answer allows the other person to steal your question if you get it wrong<br><br>Now you can start the Race to Hilbert's Hotel! The first player presses roll to get a randomly generated linear equation.<br><br>Next you input what you think the answer is and press Check answer!<br><br>Based on the game rules you have set and whether or not you got the answer right, the piece will move or the opponent will get a turn.</p>
                         </div>
                     </div>
                     <div class="modal-footer">
@@ -184,8 +184,8 @@ M 93.5,720.5 C 93.333336,719.833313 93.002487,719.161377 93.023895,718.500793 C 
             const answers = [function (a,b) {return b-a}, function (a,b) {return b-a}, function (a,b) {return a+b}, function (a,b) {return a-b}]
             const answer_format = [function (a) {return a > 0 && Number.isInteger(a)}, function (a) {return Number.isInteger(a)}, function (a) {return !Number.isInteger(a)}]
 
-            var is = [0,0]; //[22/126*document.getElementById(paths[0]).getTotalLength(),0];//
-            var cursqs = [0,0]; //[22,0]; //
+            var is = [0,0];
+            var cursqs = [0,0];
 
             var answer, a, b, index;
             var bridge = false;
@@ -314,7 +314,7 @@ M 93.5,720.5 C 93.333336,719.833313 93.002487,719.161377 93.023895,718.500793 C 
                 }
                 var restrictab = []
                 for (var j = 0; j < ab_restrictions.length; j++) {
-                    restricteq.push(parseInt(ab_restrictions[j].dataset.abtype))
+                    restrictab.push(parseInt(ab_restrictions[j].dataset.abtype))
                 }
                 var restrictans = []
                 for (var j = 0; j < ans_restrictions.length; j++) {
