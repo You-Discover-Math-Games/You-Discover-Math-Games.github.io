@@ -37,5 +37,4 @@ Open `EuclidSays/index.html` or `Race2HH/index.html` in a browser. Euclid Says n
 ```
 EuclidSays/   index.html, tutorial GIFs, favicon
 Race2HH/      index.html, board and piece images
-              (path/bridge SVG + PNG and hilbert.gif are source art and aren't loaded by the page)
 ```
