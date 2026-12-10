@@ -1,12 +1,12 @@
 # You Discover Math Games
 
-Two browser-based math games for middle school students.
+As a volunteer for <a href="https://www.youdiscovermath.org/" target="_blank">You Discover Math (YDM)</a>, I helped them code tutoring game to use in their sessions, targeted toward tutoring sessions.
 
 ## Games
 
 ### Euclid Says - <a href="https://you-discover-math-games.github.io/EuclidSays/" target="_blank">play</a>
 
-A geometry construction game built on an embedded <a href="https://www.geogebra.org/" target="_blank">GeoGebra</a> canvas. Each round gives a prompt such as:
+A geometry construction game built on an embedded Geogebra canvas. Each round gives a prompt such as:
 
 > If possible draw a (plane) geometric figure and label two angles A and B, one of which is acute and the other of which is obtuse, such that angle A and angle B are supplementary.
 
@@ -26,4 +26,4 @@ Settings control:
 - which equation forms appear
 - the range for `a` and `b`
 - whether answers must be positive whole numbers or can be any integer
-- the wrong-answer rule: none, move back one space (**Penalty**), or the other player gets to answer (**Steal**)
+- the wrong-answer rule: none, move back one space, or the other player gets to answer
