@@ -4,9 +4,9 @@ Two browser-based math games for middle school students.
 
 ## Games
 
-### Euclid Says - [play](https://you-discover-math-games.github.io/EuclidSays/)
+### Euclid Says - <a href="https://you-discover-math-games.github.io/EuclidSays/" target="_blank">play</a>
 
-A geometry construction game built on an embedded [GeoGebra](https://www.geogebra.org/) canvas. Each round gives a prompt such as:
+A geometry construction game built on an embedded <a href="https://www.geogebra.org/" target="_blank">GeoGebra</a> canvas. Each round gives a prompt such as:
 
 > If possible draw a (plane) geometric figure and label two angles A and B, one of which is acute and the other of which is obtuse, such that angle A and angle B are supplementary.
 
@@ -17,7 +17,7 @@ Players draw and label the figure, or mark the prompt **Impossible**, then write
 - Settings let you turn individual terms on or off (acute, obtuse, right, congruent, complementary, supplementary, adjacent).
 - A built-in tutorial covers the GeoGebra tools the game needs, with GIFs.
 
-### Race to Hilbert's Hotel - [play](https://you-discover-math-games.github.io/Race2HH/)
+### Race to Hilbert's Hotel - <a href="https://you-discover-math-games.github.io/Race2HH/" target="_blank">play</a>
 
 A two-player board game for practicing one-step linear equations. Players take turns rolling for an equation (`x + a = b`, `a - x = b`, ...), and a correct answer moves their piece forward by the answer's value. Some board squares send you forward or back, give an extra turn, or take you across a bridge shortcut. The first player to reach Hilbert's Hotel wins.
 
